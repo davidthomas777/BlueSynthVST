@@ -2,7 +2,7 @@
 
 A dual-oscillator subtractive/FM synthesizer built with C++17 and JUCE 8. Available as **VST3**, **AU**, and a **standalone macOS app**.
 
-[Features](#features) · [Build and install](#build-and-install) · [Tests](#tests) · [Architecture](docs/architecture.md) · [Source map](#source-map)
+[Features](#features) · [Build and install](#build-and-install) · [Tests](#tests) · [Architecture](docs/architecture.md) · [Technical report](BlueSynth%20Technical%20Report.pdf) · [Source map](#source-map)
 
 ![BlueSynth Classic Blue interface with oscillator, filter, keyboard, and LFO panels](docs/screenshot-classic.png)
 
